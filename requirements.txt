@@ -1,11 +1,11 @@
 --find-links https://download.pytorch.org/whl/torch_stable.html
 
-tensorflow==2.5.3
+tensorflow==2.12.1
 # tensorflow-gpu==1.15
 google-api-python-client
 oauth2client
 tqdm
 numpy
 pandas==0.25.3
-torch===1.4.0
+torch===2.4.0
 allennlp
